@@ -1,0 +1,6 @@
+{
+  "name": "PySales Lab — Week 2 Python Sales Analysis",
+  "description": "Interactive Python, Pandas, NumPy, and Matplotlib workspace for cleaning multi-CSV sales datasets, analyzing monthly trends, top products, and city revenue, and exporting Google Colab notebooks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
